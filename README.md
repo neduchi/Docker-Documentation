@@ -4,7 +4,9 @@ Group 3:Dockerized Website Deployment (Complete Step-by-Step Guide)
 
 This guide will help you complete the project, collect the correct screenshots, prepare GitHub, and write the report.
 
-Project Architecture
+
+
+PROJECT ARCHITECTURE
 User Browser
       |
       v
@@ -24,7 +26,6 @@ Step 1: Create Repository
 Go to:
 
 GitHub
-
 Create repository:
 
 dockerized-company-website
