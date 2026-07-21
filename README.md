@@ -2,9 +2,6 @@ Docker-Documentation
 Dockerized web sitedeployment using AWS EC2, Docker and NGINIX
 Group 3:Dockerized Website Deployment (Complete Step-by-Step Guide)
 
-This guide will help you complete the project, collect the correct screenshots, prepare GitHub, and write the report.
-
-
 
 PROJECT ARCHITECTURE
 User Browser
